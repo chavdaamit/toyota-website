@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    height: 80px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.home img {
+    width: 100%;
+}
+
+.home2 {
+    display: flex;
+    padding: 20px 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex: 1 1 120px;
+}
+
+.box1 i {
+    color: red;
+    font-size: 40px;
+    text-align: center;
+}
+
+.box1 a {
+    text-decoration: none;
+    padding-top: 8px;
+    color: black;
+    font-size: 14px;
+}
+
+.home3 {
+    padding-top: 20px;
+}
+
+.box2 img {
+    width: 100%;
+}
+
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.box4 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box3 {
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.box3 img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.container1 {
+    padding: 30px 15px;
+}
+
+.container1 h1 {
+    text-align: center;
+    font-size: 28px;
+    padding-bottom: 20px;
+}
+
+.info {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.box5 {
+    width: 22%;
+    text-align: center;
+    min-width: 200px;
+}
+
+.box5 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box5 h2 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btn-more {
+    margin-top: 10px;
+    width: 130px;
+    height: 40px;
+    color: white;
+    font-weight: 700;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.more-from {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+}
+
+.box6 {
+    width: 22%;
+    min-width: 200px;
+}
+
+.box6 img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(41, 40, 40, 0.9);
+    color: white;
+    padding: 30px 20px;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.ftr {
+    flex: 1 1 200px;
+    min-width: 200px;
+}
+
+.ftr h2 {
+    font-size: 18px;
+}
+
+.ftr ul {
+    list-style: none;
+    padding-top: 10px;
+}
+
+.ftr ul li {
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+/* ======== Base CSS (Mobile First) – No media query ======== */
+/* Tamaro existing normal code aa par chale chhe */
+
+
+/* ========== 250px AND UP ========== */
+@media (min-width: 250px) {
+    /* 250px thi upar je changes joiye hoy */
+}
+
+
+/* ========== 476px AND UP ========== */
+@media (min-width: 476px) {
+    .box5,
+    .box6 {
+        width: 45%;
+    }
+
+    .container h1,
+    .container1 h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* ========== 576px AND UP ========== */
+@media (min-width: 576px) {
+    .home2 {
+        display: flex;
+    }
+
+   footer {
+        text-align: left;
+    }
+
+    .ftr {
+        flex: 1 1 45%;
+    }
+}
+
+
+/* ========== 768px AND UP ========== */
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+    }
+
+    .nav ul {
+        display: flex;
+    }
+
+    .box3 {
+        width: 45%;
+    }
+
+    .box5,
+    .box6 {
+        width: 30%;
+    }
+
+.ftr {
+        flex: 1 1 22%;
+    }
+
+
+}
+
+
+/* ========== 990px AND UP ========== */
+@media (min-width: 990px) {
+    .navbar {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+
+    .box3 {
+        width: 30%;
+    }
+
+    .box5,
+    .box6 {
+        width: 22%;
+    }
+}
+
+
+/* ========== 1200px AND UP ========== */
+@media (min-width: 1200px) {
+    .nav ul {
+        gap: 25px;
+    }
+
+    .box3 {
+        width: 280px;
+    }
+
+    .container h1 {
+        font-size: 32px;
+    }
+
+    footer {
+        justify-content: space-between;
+        gap: 30px;
+    }
+}
+
+
+/* ========== 1400px AND UP (OPTIONAL) ========== */
+@media (min-width: 1400px) {
+    .nav ul {
+        gap: 30px;
+    }
+
+    .box3 {
+        width: 300px;
+    }
+}
